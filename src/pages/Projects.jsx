@@ -5,10 +5,11 @@ import { projects } from "../data/projects";
 
 export default function Projects() {
   const [filter, setFilter] = useState("All");
-  const categories = ["All", "AWS", "Linux", "Web"];
+  const categories = ["All", "AWS", "AI", "Linux", "Web"];
   const visible = useMemo(() => projects.filter((project) => {
     if (filter === "All") return true;
     if (filter === "AWS") return project.category.includes("AWS");
+    if (filter === "AI") return project.category.includes("AI");
     if (filter === "Linux") return project.category.includes("Linux") || project.title.includes("Linux");
     return project.category.includes("Web") || project.category.includes("NASA");
   }), [filter]);
