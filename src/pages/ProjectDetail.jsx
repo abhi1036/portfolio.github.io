@@ -19,7 +19,8 @@ export default function ProjectDetail() {
         <div className="detail-actions">
           <span className="project-status">{project.status}</span>
           {project.liveDemo && <a className="text-link" href={project.liveDemo} target="_blank" rel="noreferrer">Live demo <ArrowUpRight size={15} /></a>}
-          {project.repo && <a className="text-link" href={project.repo} target="_blank" rel="noreferrer">View source <ExternalLink size={15} /></a>}
+          {project.repo && <a className="text-link" href={project.repo} target="_blank" rel="noreferrer">Backend source <ExternalLink size={15} /></a>}
+          {project.frontendRepo && <a className="text-link" href={project.frontendRepo} target="_blank" rel="noreferrer">Frontend source <ExternalLink size={15} /></a>}
         </div>
       </div>
 
@@ -51,7 +52,8 @@ export default function ProjectDetail() {
 
       {project.gallery?.length > 0 && (
         <section className="detail-section">
-          <p className="eyebrow">04 / PROJECT EVIDENCE</p><h2>Deployment screenshots</h2>
+          <p className="eyebrow">04 / PROJECT VISUALS</p><h2>{project.galleryTitle || "Project screenshots"}</h2>
+          {project.galleryNote && <p className="muted">{project.galleryNote}</p>}
           <div className="project-gallery">
             {project.gallery.map((item) => (
               <a className="gallery-item" href={item.src} target="_blank" rel="noreferrer" key={item.src}>
