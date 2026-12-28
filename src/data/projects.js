@@ -156,20 +156,20 @@ export const projects = [
     repo: "https://github.com/abhi1036/nexus-ai",
     frontendRepo: "https://github.com/abhi1036/nexus-ai-frontend",
     liveDemo: "https://www.nexus-ai-nv.run.place/",
-    galleryTitle: "Interface previews",
-    galleryNote: "Illustrative UI mockups from the project documentation, not captured live-session screenshots.",
+    galleryTitle: "Actual application screenshots",
+    galleryNote: "Captured from the deployed Nexus AI application.",
     gallery: [
       {
+        title: "Chat response",
+        src: "/images/nexus-ai/chat-response.webp",
+      },
+      {
         title: "Welcome workspace",
-        src: "https://raw.githubusercontent.com/abhi1036/nexus-ai-frontend/main/docs/screenshots/01-welcome-dark.svg",
+        src: "/images/nexus-ai/welcome-workspace.webp",
       },
       {
-        title: "Chat and model details",
-        src: "https://raw.githubusercontent.com/abhi1036/nexus-ai-frontend/main/docs/screenshots/02-chat-and-model-details.svg",
-      },
-      {
-        title: "Responsive mobile layout",
-        src: "https://raw.githubusercontent.com/abhi1036/nexus-ai-frontend/main/docs/screenshots/03-mobile-layout.svg",
+        title: "Mobile sidebar",
+        src: "/images/nexus-ai/mobile-sidebar.webp",
       },
     ],
   },
