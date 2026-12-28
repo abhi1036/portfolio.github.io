@@ -17,6 +17,7 @@ export default function ProjectCard({ project }) {
       </div>
       <div className="project-card-actions">
         <Link to={`/projects/${project.slug}`} className="text-link">View case study <ArrowUpRight size={16} /></Link>
+        {project.liveDemo && <a href={project.liveDemo} target="_blank" rel="noreferrer" className="icon-link" aria-label="Open live project"><ExternalLink size={17} /></a>}
         {project.repo && <a href={project.repo} target="_blank" rel="noreferrer" className="icon-link" aria-label="Open source repository"><ExternalLink size={17} /></a>}
       </div>
     </article>
