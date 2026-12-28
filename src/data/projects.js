@@ -154,7 +154,24 @@ export const projects = [
       "How to deploy and operate a frontend and API as separate services.",
     ],
     repo: "https://github.com/abhi1036/nexus-ai",
+    frontendRepo: "https://github.com/abhi1036/nexus-ai-frontend",
     liveDemo: "https://www.nexus-ai-nv.run.place/",
+    galleryTitle: "Interface previews",
+    galleryNote: "Illustrative UI mockups from the project documentation, not captured live-session screenshots.",
+    gallery: [
+      {
+        title: "Welcome workspace",
+        src: "https://raw.githubusercontent.com/abhi1036/nexus-ai-frontend/main/docs/screenshots/01-welcome-dark.svg",
+      },
+      {
+        title: "Chat and model details",
+        src: "https://raw.githubusercontent.com/abhi1036/nexus-ai-frontend/main/docs/screenshots/02-chat-and-model-details.svg",
+      },
+      {
+        title: "Responsive mobile layout",
+        src: "https://raw.githubusercontent.com/abhi1036/nexus-ai-frontend/main/docs/screenshots/03-mobile-layout.svg",
+      },
+    ],
   },
   {
     slug: "terraguard-climate-risk-tracker",
