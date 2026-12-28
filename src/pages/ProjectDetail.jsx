@@ -18,6 +18,7 @@ export default function ProjectDetail() {
         <p className="page-description">{project.summary}</p>
         <div className="detail-actions">
           <span className="project-status">{project.status}</span>
+          {project.liveDemo && <a className="text-link" href={project.liveDemo} target="_blank" rel="noreferrer">Live demo <ArrowUpRight size={15} /></a>}
           {project.repo && <a className="text-link" href={project.repo} target="_blank" rel="noreferrer">View source <ExternalLink size={15} /></a>}
         </div>
       </div>
